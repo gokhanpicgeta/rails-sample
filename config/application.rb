@@ -38,5 +38,8 @@ module RailsSample
 
     # Don't generate system test files.
     config.generators.system_tests = nil
+
+    require_relative "../app/middleware/request_logger"
+    config.middleware.use RequestLogger
   end
 end
