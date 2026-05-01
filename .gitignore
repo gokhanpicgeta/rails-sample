@@ -26,3 +26,4 @@
 # Bundler
 /.bundle
 /vendor/bundle
+.factory/
