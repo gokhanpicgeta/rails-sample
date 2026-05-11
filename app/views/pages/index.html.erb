@@ -1,0 +1,28 @@
+<h1>Posts</h1>
+
+<% if @posts.any? %>
+  <ul>
+    <% @posts.each do |post| %>
+      <li>
+        <h3><%= post.title %></h3>
+        <p><%= post.description %></p>
+      </li>
+    <% end %>
+  </ul>
+
+  <% if @total_pages > 1 %>
+    <div class="pagination">
+      <% if @current_page > 1 %>
+        <%= link_to "Previous", root_path(page: @current_page - 1) %>
+      <% end %>
+
+      <span>Page <%= @current_page %> of <%= @total_pages %></span>
+
+      <% if @current_page < @total_pages %>
+        <%= link_to "Next", root_path(page: @current_page + 1) %>
+      <% end %>
+    </div>
+  <% end %>
+<% else %>
+  <p>No posts yet.</p>
+<% end %>
