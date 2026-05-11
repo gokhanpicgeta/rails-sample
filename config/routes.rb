@@ -9,6 +9,11 @@ Rails.application.routes.draw do
   # get "manifest" => "rails/pwa#manifest", as: :pwa_manifest
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
+  # Contact form
+  get "contact", to: "contacts#new", as: :contact
+  post "contact", to: "contacts#create"
+  get "contact/confirmation", to: "contacts#confirmation", as: :contact_confirmation
+
   # Defines the root path route ("/")
   # root "posts#index"
 end
