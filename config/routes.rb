@@ -12,6 +12,7 @@ Rails.application.routes.draw do
   # Contact form
   get "contact", to: "contacts#new", as: :contact
   post "contact", to: "contacts#create"
+  get "contact/confirmation", to: "contacts#confirmation", as: :contact_confirmation
 
   # Defines the root path route ("/")
   # root "posts#index"

@@ -6,10 +6,13 @@ class ContactsController < ApplicationController
   def create
     @contact = Contact.new(contact_params)
     if @contact.valid?
-      redirect_to contact_path, notice: 'Message sent successfully!'
+      redirect_to contact_confirmation_path, notice: 'Message sent successfully!'
     else
       render :new, status: :unprocessable_entity
     end
+  end
+
+  def confirmation
   end
 
   private
