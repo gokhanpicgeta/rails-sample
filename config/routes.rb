@@ -12,8 +12,6 @@ Rails.application.routes.draw do
   # Defines the root path route ("/")
   # root "posts#index"
 
-  # Error handling
-  match "/404", to: "errors#not_found", via: :all
-  match "/500", to: "errors#internal_error", via: :all
-  match "*unmatched_route", to: "errors#not_found", via: :all
+  # Catch all unmatched routes and show custom 404 page
+  match "*path", to: "errors#not_found", via: :all
 end
