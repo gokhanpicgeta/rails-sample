@@ -14,7 +14,7 @@
         </div>
       <% end %>
 
-      <%= form_with model: @contact, local: true do |form| %>
+      <%= form_with model: @contact, url: contacts_path, local: true do |form| %>
         <div class="mb-3">
           <%= form.label :name %>
           <%= form.text_field :name, class: "form-control" %>

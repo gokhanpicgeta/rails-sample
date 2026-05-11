@@ -18,6 +18,7 @@
 
 # Editor / Claude
 .claude/
+.crucible/
 
 # Environment
 .env
